@@ -24,11 +24,11 @@ jobs:
           node-version: 22
 
       - name: Install frontend dependencies
-        working-directory: frontend
+        working-directory: pern-todo-app/frontend
         run: npm ci
 
       - name: Build frontend
-        working-directory: frontend
+        working-directory: pern-todo-app/frontend
         run: npm run build
 
   backend-check:
@@ -45,10 +45,10 @@ jobs:
           node-version: 22
 
       - name: Install backend dependencies
-        working-directory: backend
+        working-directory: pern-todo-app/backend
         run: npm ci
 
       - name: Check backend syntax
-        working-directory: backend
+        working-directory: pern-todo-app/backend
         run: node --check src/server.js
 
